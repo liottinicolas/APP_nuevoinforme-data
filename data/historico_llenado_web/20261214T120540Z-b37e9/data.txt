@@ -1,0 +1,10 @@
+file: historico_llenado_web.rds
+file_size: 10176308
+pin_hash: b37e9ed1e8dfdd58
+type: rds
+title: 'historico_llenado_web: a pinned 713444 x 15 data frame'
+description: ~
+tags: ~
+urls: ~
+created: 20261214T120540Z
+api_version: 1
